@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyPuskeswan</string>
+    <string name="app_tagline">Pelayanan Kesehatan Hewan</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_data">Data</string>
+    <string name="nav_input">Input</string>
+    <string name="nav_akun">Akun</string>
+
+    <!-- Login -->
+    <string name="login_title">MyPuskeswan</string>
+    <string name="login_subtitle">Sistem Terpadu Pelayanan Kesehatan Hewan</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_error">Username atau password salah</string>
+    <string name="login_loading">Sedang masuk…</string>
+
+    <!-- Beranda -->
+    <string name="stat_total_records">Total Record</string>
+    <string name="stat_total_sakit">Total Hewan Sakit</string>
+    <string name="stat_spesies">Jumlah Spesies</string>
+    <string name="stat_diagnosis">Jenis Diagnosis</string>
+    <string name="stat_kecamatan">Kecamatan</string>
+    <string name="stat_desa">Desa</string>
+    <string name="title_beranda">Beranda</string>
+
+    <!-- Data -->
+    <string name="title_data">Data Pelayanan</string>
+    <string name="filter_year">Filter Tahun</string>
+    <string name="filter_all_years">Semua Tahun</string>
+    <string name="loading_data">Memuat data…</string>
+    <string name="no_data">Belum ada data</string>
+    <string name="load_more">Muat Lebih Banyak</string>
+
+    <!-- Input -->
+    <string name="title_input">Input Data</string>
+    <string name="form_pelayanan">Pelayanan Hewan</string>
+    <string name="form_vaksinasi">Vaksinasi</string>
+    <string name="form_kegiatan">Kegiatan Lain</string>
+    <string name="btn_submit">Kirim</string>
+    <string name="submit_success">Data berhasil disimpan</string>
+    <string name="submit_error">Gagal menyimpan data</string>
+
+    <!-- Form Labels -->
+    <string name="label_tanggal">Tanggal</string>
+    <string name="label_kecamatan">Kecamatan</string>
+    <string name="label_desa">Desa</string>
+    <string name="label_pemilik">Nama Pemilik</string>
+    <string name="label_spesies">Spesies</string>
+    <string name="label_kelamin">Jenis Kelamin</string>
+    <string name="label_umur">Umur</string>
+    <string name="label_diagnosis">Diagnosis</string>
+    <string name="label_gejala">Gejala Klinis</string>
+    <string name="label_obat">Obat &amp; Dosis</string>
+    <string name="label_jml_sakit">Jml Sakit</string>
+    <string name="label_jml_populasi">Jml Populasi</string>
+    <string name="label_jenis_vaksin">Jenis Vaksin</string>
+    <string name="label_jml_ekor">Jumlah Ekor</string>
+    <string name="label_jenis_kegiatan">Jenis Kegiatan</string>
+    <string name="label_petugas">Petugas</string>
+    <string name="label_keterangan">Keterangan</string>
+
+    <!-- Akun -->
+    <string name="title_akun">Akun Saya</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="app_version">Versi 1.0.0</string>
+
+    <!-- Misc -->
+    <string name="retry">Coba Lagi</string>
+</resources>
